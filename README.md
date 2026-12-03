@@ -167,14 +167,19 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 ## 🚀 Developer Journey
 
-\<p align="center">   \<i>From learning the fundamentals to building real-world solutions.\</i> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/01-LEARN-0A66C2?style=for-the-badge](https://img.shields.io/badge/01-LEARN-0A66C2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/02-PRACTICE-6C5CE7?style=for-the-badge](https://img.shields.io/badge/02-PRACTICE-6C5CE7?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/03-BUILD-8E44AD?style=for-the-badge](https://img.shields.io/badge/03-BUILD-8E44AD?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/04-GROW-16A085?style=for-the-badge](https://img.shields.io/badge/04-GROW-16A085?style=for-the-badge)" /> \</p>
 
-\<table>   \<tr>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/01-LEARN-0A66C2?style=for-the-badge](https://img.shields.io/badge/01-LEARN-0A66C2?style=for-the-badge)" />       \<br/>\<br/>       📚       \<br/>       \*\*Learn\*\*       \<br/>       \<sub>Mastering programming fundamentals\</sub>     \</td>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/02-PRACTICE-6C5CE7?style=for-the-badge](https://img.shields.io/badge/02-PRACTICE-6C5CE7?style=for-the-badge)" />       \<br/>\<br/>       💻       \<br/>       \*\*Practice\*\*       \<br/>       \<sub>Java, DSA & problem solving\</sub>     \</td>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/03-BUILD-8E44AD?style=for-the-badge](https://img.shields.io/badge/03-BUILD-8E44AD?style=for-the-badge)" />       \<br/>\<br/>       🛠️       \<br/>       \*\*Build\*\*       \<br/>       \<sub>Creating practical projects\</sub>     \</td>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/04-GROW-16A085?style=for-the-badge](https://img.shields.io/badge/04-GROW-16A085?style=for-the-badge)" />       \<br/>\<br/>       🚀       \<br/>       \*\*Grow\*\*       \<br/>       \<sub>Exploring new technologies\</sub>     \</td>   \</tr> \</table>
+\<p align="center">   📚 \<b>Learn\</b> \&nbsp; → \&nbsp;   💻 \<b>Practice\</b> \&nbsp; → \&nbsp;   🛠️ \<b>Build\</b> \&nbsp; → \&nbsp;   🚀 \<b>Grow\</b> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-Continuous%20Learning-0A66C2?style=flat-square](https://img.shields.io/badge/FOCUS-Continuous%20Learning-0A66C2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/CURRENTLY-Building%20Projects-8E44AD?style=flat-square](https://img.shields.io/badge/CURRENTLY-Building%20Projects-8E44AD?style=flat-square)" />   \<img src="[https://img.shields.io/badge/MINDSET-Never%20Stop%20Growing-16A085?style=flat-square](https://img.shields.io/badge/MINDSET-Never%20Stop%20Growing-16A085?style=flat-square)" /> \</p>
+\<p align="center">   \<i>Mastering fundamentals • Practicing Java & DSA • Building real-world projects • Exploring new technologies\</i> \</p>
 
 \<p align="center">
-&#x20; \<b>✨ Learn with Purpose · Build with Passion · Grow Every Day\</b>
+&#x20; \<img src="[https://img.shields.io/badge/FOCUS-Continuous%20Learning-0A66C2?style=flat-square](https://img.shields.io/badge/FOCUS-Continuous%20Learning-0A66C2?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-Always%20Building-8E44AD?style=flat-square](https://img.shields.io/badge/STATUS-Always%20Building-8E44AD?style=flat-square)" />
+\</p>
+
+\<p align="center">
+&#x20; \*\*✨ Learn. Build. Improve. Repeat.\*\*
 \</p>
 
 ---
