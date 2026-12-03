@@ -165,23 +165,41 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 ---
 
-## 🚀 Developer Journey
+## 🚀 My Developer Journey
 
-\<p align="center">   \<i>Keep Learning • Keep Building • Keep Growing\</i> \</p>
+<p align="center">
+  <i>Keep Learning • Keep Building • Keep Growing</i>
+</p>
 
-\<div align="center">
+<table align="center">
+  <tr>
+    <th>🌱 Learning</th>
+    <th>💻 Coding</th>
+    <th>🛠️ Building</th>
+    <th>🚀 Growing</th>
+  </tr>
+  <tr>
+    <td align="center">Strengthening fundamentals</td>
+    <td align="center">Practicing Java &amp; DSA</td>
+    <td align="center">Creating real-world projects</td>
+    <td align="center">Exploring new technologies</td>
+  </tr>
+  <tr>
+    <td align="center">📚 Learn</td>
+    <td align="center">⌨️ Practice</td>
+    <td align="center">⚙️ Build</td>
+    <td align="center">📈 Improve</td>
+  </tr>
+</table>
 
-|         🌱 Learning        |       💻 Coding       |         🛠️ Building         |         🚀 Growing         |
-| :------------------------: | :-------------------: | :--------------------------: | :------------------------: |
-| Strengthening fundamentals | Practicing Java & DSA | Creating real-world projects | Exploring new technologies |
-|          **Learn**         |      **Practice**     |           **Build**          |         **Improve**        |
+<p align="center">
+  <img src="https://img.shields.io/badge/Currently_Building-Projects-blueviolet?style=for-the-badge" alt="Currently Building Projects" />
+  <img src="https://img.shields.io/badge/Mindset-Always_Learning-0A66C2?style=for-the-badge" alt="Always Learning" />
+</p>
 
-\</div>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Currently_Building-Projects-blueviolet?style=for-the-badge](https://img.shields.io/badge/Currently_Building-Projects-blueviolet?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Mindset-Always_Learning-0A66C2?style=for-the-badge](https://img.shields.io/badge/Mindset-Always_Learning-0A66C2?style=for-the-badge)" /> \</p>
-
-\<p align="center">   \<b>✨ Dream Big. Code Better. Achieve More.\</b> \</p>
-
+<p align="center">
+  <b>✨ Dream Big. Code Better. Achieve More.</b>
+</p>
 
 ---
 
