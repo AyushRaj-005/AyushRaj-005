@@ -165,41 +165,17 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 ---
 
-## 🚀 My Developer Journey
+## 🚀 Developer Journey
 
-<p align="center">
-  <i>Keep Learning • Keep Building • Keep Growing</i>
-</p>
+\<p align="center">   \<i>From learning the fundamentals to building real-world solutions.\</i> \</p>
 
-<table align="center">
-  <tr>
-    <th>🌱 Learning</th>
-    <th>💻 Coding</th>
-    <th>🛠️ Building</th>
-    <th>🚀 Growing</th>
-  </tr>
-  <tr>
-    <td align="center">Strengthening fundamentals</td>
-    <td align="center">Practicing Java &amp; DSA</td>
-    <td align="center">Creating real-world projects</td>
-    <td align="center">Exploring new technologies</td>
-  </tr>
-  <tr>
-    <td align="center">📚 Learn</td>
-    <td align="center">⌨️ Practice</td>
-    <td align="center">⚙️ Build</td>
-    <td align="center">📈 Improve</td>
-  </tr>
-</table>
+\<table>   \<tr>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/01-LEARN-0A66C2?style=for-the-badge](https://img.shields.io/badge/01-LEARN-0A66C2?style=for-the-badge)" />       \<br/>\<br/>       📚       \<br/>       \*\*Learn\*\*       \<br/>       \<sub>Mastering programming fundamentals\</sub>     \</td>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/02-PRACTICE-6C5CE7?style=for-the-badge](https://img.shields.io/badge/02-PRACTICE-6C5CE7?style=for-the-badge)" />       \<br/>\<br/>       💻       \<br/>       \*\*Practice\*\*       \<br/>       \<sub>Java, DSA & problem solving\</sub>     \</td>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/03-BUILD-8E44AD?style=for-the-badge](https://img.shields.io/badge/03-BUILD-8E44AD?style=for-the-badge)" />       \<br/>\<br/>       🛠️       \<br/>       \*\*Build\*\*       \<br/>       \<sub>Creating practical projects\</sub>     \</td>     \<td align="center" width="25%">       \<img src="[https://img.shields.io/badge/04-GROW-16A085?style=for-the-badge](https://img.shields.io/badge/04-GROW-16A085?style=for-the-badge)" />       \<br/>\<br/>       🚀       \<br/>       \*\*Grow\*\*       \<br/>       \<sub>Exploring new technologies\</sub>     \</td>   \</tr> \</table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Currently_Building-Projects-blueviolet?style=for-the-badge" alt="Currently Building Projects" />
-  <img src="https://img.shields.io/badge/Mindset-Always_Learning-0A66C2?style=for-the-badge" alt="Always Learning" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-Continuous%20Learning-0A66C2?style=flat-square](https://img.shields.io/badge/FOCUS-Continuous%20Learning-0A66C2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/CURRENTLY-Building%20Projects-8E44AD?style=flat-square](https://img.shields.io/badge/CURRENTLY-Building%20Projects-8E44AD?style=flat-square)" />   \<img src="[https://img.shields.io/badge/MINDSET-Never%20Stop%20Growing-16A085?style=flat-square](https://img.shields.io/badge/MINDSET-Never%20Stop%20Growing-16A085?style=flat-square)" /> \</p>
 
-<p align="center">
-  <b>✨ Dream Big. Code Better. Achieve More.</b>
-</p>
+\<p align="center">
+&#x20; \<b>✨ Learn with Purpose · Build with Passion · Grow Every Day\</b>
+\</p>
 
 ---
 
