@@ -151,7 +151,7 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 # 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
+
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=AyushRaj-005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ayush Raj GitHub Stats" />
