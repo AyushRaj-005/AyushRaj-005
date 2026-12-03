@@ -165,23 +165,32 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 ---
 
-## 🚀 DEVELOPER JOURNEY
+## 🚀 THE DEVELOPER JOURNEY
 
-### `01` 🌱 LEARN ━━━ `02` 💻 PRACTICE ━━━ `03` 🛠️ BUILD ━━━ `04` 🚀 GROW
+<p align="center">   <i>Turning curiosity into code, and ideas into reality.\</i> \</p>
 
-| 🌱 LEARN | 💻 PRACTICE | 🛠️ BUILD | 🚀 GROW |
-|:---:|:---:|:---:|:---:|
-| Fundamentals | Java & DSA | Real-world Projects | New Technologies |
-| 📚 Understand | ⌨️ Improve | ⚙️ Create | 📈 Evolve |
+<p align="center">   <img src="[https://img.shields.io/badge/01-EXPLORE-0A66C2?style=for-the-badge](https://img.shields.io/badge/01-EXPLORE-0A66C2?style=for-the-badge)" />   ➜   <img src="[https://img.shields.io/badge/02-LEARN-6C5CE7?style=for-the-badge](https://img.shields.io/badge/02-LEARN-6C5CE7?style=for-the-badge)" >   ➜   <img src="[https://img.shields.io/badge/03-CREATE-8E44AD?style=for-the-badge](https://img.shields.io/badge/03-CREATE-8E44AD?style=for-the-badge)" />   ➜   <img src="[https://img.shields.io/badge/04-INNOVATE-16A085?style=for-the-badge](https://img.shields.io/badge/04-INNOVATE-16A085?style=for-the-badge)" /> \</p>
+
+| 🎯 CURRENT MISSION           | ⚡ TECHNICAL FOCUS      |
+| :--------------------------- | :--------------------- |
+| Building meaningful projects | Java & Data Structures |
+| Improving problem-solving    | React & JavaScript     |
+| Learning by doing            | MERN Stack & MySQL     |
+
+### 🧠 MY DEVELOPER PHILOSOPHY
+
+> Don't just write code. Understand it, improve it, and build something meaningful.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ALWAYS-LEARNING-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ALWAYS-BUILDING-8E44AD?style=for-the-badge" />
+&#x20; \<img src="[https://img.shields.io/badge/MINDSET-Problem%20Solver-blueviolet?style=flat-square](https://img.shields.io/badge/MINDSET-Problem%20Solver-blueviolet?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/APPROACH-Learn%20By%20Building-0A66C2?style=flat-square](https://img.shields.io/badge/APPROACH-Learn%20By%20Building-0A66C2?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/GOAL-Continuous%20Growth-16A085?style=flat-square](https://img.shields.io/badge/GOAL-Continuous%20Growth-16A085?style=flat-square)" />
 </p>
 
 <p align="center">
-  <b>✨ LEARN MORE. BUILD BETTER. GROW STRONGER.</b>
+&#x20; \<b>✨ THINK. CODE. CREATE. REPEAT.\</b>
 </p>
+
 
 ---
 
