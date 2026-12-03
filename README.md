@@ -1,221 +1,224 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:0066FF,100:7B2FFF&height=220&section=header&text=Ayush%20Raj&fontSize=70&fontColor=ffffff&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:0066FF,100:7B2FFF&height=220&section=header&text=Ayush%20Raj&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=25&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=Future+Software+Engineer;Web+%7C+Android+Developer;Java+%7C+DSA+Enthusiast;Full+Stack+Project+Builder" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=800&lines=Future+Software+Engineer;Web+%7C+Android+Developer;Java+%7C+DSA+Enthusiast;AI+%7C+Software+Project+Builder"/>
+<br/>
 
+<a href="https://ayushraj-codes-005.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-00C6FF?style=for-the-badge&logoColor=white"/>
+</a>
+<a href="https://github.com/AyushRaj-005/StudyVault">
+<img src="https://img.shields.io/badge/📚_STUDYVAULT-7B2FFF?style=for-the-badge"/>
+</a>
 
 </div>
 
-
-<img align="right" width="380" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/coding.gif">
-
+<img align="right" width="350" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/coding.gif"/>
 
 # 👋 Hi, I'm Ayush Raj
 
+### 🚀 Web Developer | Android Developer | Java Programmer | DSA Enthusiast
 
-### 🚀 Web Developer | Android Developer | Java Programmer | DSA Enthusiast | Future Software Engineer
+I am an MCA student and aspiring software engineer passionate about building practical software solutions and exploring modern technologies.
 
-
-I am a passionate developer interested in building real-world software solutions using modern technologies.
-
-
-## 👨‍💻 About Me
-
-
-- 🔭 Currently working on **Web Development Projects**
-- 🌱 Learning **Advanced DSA, Backend Development & System Design**
-- 💻 Interested in **Artificial Intelligence and Software Engineering**
-- 🚀 Building projects to improve my development skills
-- 🤝 Open for collaboration and new opportunities
-- ☕ Love solving programming problems
-
+- 🎓 MCA Student at Lovely Professional University
+- 🔭 Building full-stack web development projects
+- 🌱 Learning Advanced DSA and Backend Development
+- 💻 Interested in Artificial Intelligence and Software Engineering
+- 🚀 Turning ideas into practical software applications
+- 🤝 Open to collaboration and learning opportunities
 
 <br clear="right"/>
 
-
 ---
 
-
-# 🧊 Languages & Tools
-
+# 🌐 My Portfolio
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,javascript,react,nodejs,mongodb,mysql,git,github,vscode,androidstudio&perline=8"/>
+<a href="https://ayushraj-codes-005.vercel.app/">
+
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-Visit_Website-00C6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+</a>
+
+**Explore my projects, technical skills and developer journey.**
 
 </div>
 
+---
+
+# 🧊 Languages & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,javascript,react,nodejs,express,mongodb,mysql,git,github,vscode,androidstudio&perline=8"/>
+
+</div>
 
 ---
 
-
 # 🚀 Featured Projects
 
+## 📚 1. StudyVault – Academic Management System
 
+<a href="https://github.com/AyushRaj-005/StudyVault">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-GitHub-7B2FFF?style=for-the-badge&logo=github"/>
+</a>
 
-## 🤖 AI Based Smart Exam Monitoring & Proctoring System
+A full-stack academic management and productivity platform designed to help students organize their academic activities in one place.
 
-### 👥 Group Project
+**Key Features:**
+- 📊 Interactive Academic Dashboard
+- 📚 Subject and Topic Management
+- 🎤 VivaVault – Viva Question Management
+- 💡 DoubtDiary – Academic Doubt Tracking
+- 🔄 RevisionRadar – Revision Management
+- ⏰ DeadlineRadar – Deadline Tracking
+- 👤 User Profile Management
+- 🔐 Authentication and Protected Routes
 
+**Tech Stack:**
 
-A next-generation intelligent online examination platform developed to ensure academic integrity, transparency and fairness in remote examinations.
+`React` `Vite` `Node.js` `Express.js` `MongoDB` `Mongoose`
 
+---
 
-The system combines Artificial Intelligence, Computer Vision, Face Recognition, Eye Tracking, Head Pose Estimation, Browser Monitoring, Audio Analysis and Behavioral Intelligence to detect suspicious activities in real time.
+## 🤖 2. AI-Based Smart Exam Monitoring & Proctoring System
 
+**Group Project**
 
-### 🔥 Features:
+An intelligent online examination monitoring platform designed to support academic integrity and identify potentially suspicious examination activities.
 
-- 🧠 AI Based Monitoring
+**Key Features:**
+- 🧠 AI-Based Monitoring
 - 👁️ Eye Tracking
 - 🙂 Face Recognition
 - 🎯 Head Pose Estimation
 - 🌐 Browser Monitoring
 - 🎤 Audio Analysis
 - 📊 Behavioral Analysis
-- 🚨 Real-time Suspicious Activity Detection
-
-
-### Detects:
-
-✔️ Cheating Attempts  
-✔️ Impersonation  
-✔️ Unauthorized Assistance  
-✔️ Mobile Phone Usage  
-✔️ Suspicious Objects  
-✔️ Abnormal Movements  
-
-
-
+- 🚨 Suspicious Activity Detection
 
 ---
 
+## 🛒 3. Grocery Management System
 
+A C++ file-handling based grocery management application.
 
-## 🛒 Grocery Management System
-
-
-A simple C++ file handling based grocery management application.
-
-
-### Features:
-
+**Key Features:**
 - 📦 Product Management
 - 👤 Customer Information
 - 🧾 Billing System
 - 💾 File Handling
 - 📊 Data Storage
 
+**Tech Stack:**
 
-**Technology**
-
-
+`C++` `File Handling`
 
 ---
 
+## 🌐 4. Digital Portfolio Website
 
+My personal portfolio website showcasing my developer profile, technical skills and projects.
 
-## 🌐 Digital Portfolio Website
+<div align="center">
 
+<a href="https://ayushraj-codes-005.vercel.app/">
 
-Personal portfolio website to showcase my skills and projects.
+<img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-00C6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 
+</a>
 
-Built With:
+</div>
 
+**Tech Stack:** Modern Web Technologies
 
-
-
+---
 
 # 🏆 GitHub Achievements
 
-
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=AyushRaj-005&theme=tokyonight&no-frame=true"/>
+<img src="https://github-trophies.vercel.app/?username=AyushRaj-005&theme=tokyonight&no-frame=true&margin-w=10"/>
 
 </div>
 
 ---
 
+# 📊 GitHub Statistics
 
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AyushRaj-005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushRaj-005&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AyushRaj-005&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
 
 # 📈 Contribution Graph
 
-
 <div align="center">
 
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushRaj-005&theme=tokyo-night&hide_border=true">
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushRaj-005&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
-
-
 ---
-
-
 
 # 🐍 Contribution Snake
 
-
 <div align="center">
 
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
 
-
-
 ---
-
-
 
 # 🌐 Connect With Me
 
-
 <div align="center">
 
-
 <a href="https://www.linkedin.com/in/ayusshraj">
-
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
-
-
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 
 <a href="https://github.com/AyushRaj-005">
-
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github">
-
-
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<a href="https://ayushraj-codes-005.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-7B2FFF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </div>
-
-
 
 ---
 
-
-
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:0066FF,100:7B2FFF&height=120&section=footer"/>
 
-## 💫 Code. Create. Innovate.
+### 💫 Code. Create. Innovate.
 
+**Building today. Engineering tomorrow.**
 
-⭐ Thanks for visiting my profile ⭐
-
+⭐ Thanks for visiting my GitHub Profile! ⭐
 
 </div>
-
-
-**Tech Used**
