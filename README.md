@@ -165,32 +165,36 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 ---
 
+
 ## 🚀 THE DEVELOPER JOURNEY
 
-<p align="center">   <i>Turning curiosity into code, and ideas into reality.\</i> \</p>
+*Turning curiosity into code, and ideas into reality.*
 
-<p align="center">   <img src="[https://img.shields.io/badge/01-EXPLORE-0A66C2?style=for-the-badge](https://img.shields.io/badge/01-EXPLORE-0A66C2?style=for-the-badge)" />   ➜   <img src="[https://img.shields.io/badge/02-LEARN-6C5CE7?style=for-the-badge](https://img.shields.io/badge/02-LEARN-6C5CE7?style=for-the-badge)" >   ➜   <img src="[https://img.shields.io/badge/03-CREATE-8E44AD?style=for-the-badge](https://img.shields.io/badge/03-CREATE-8E44AD?style=for-the-badge)" />   ➜   <img src="[https://img.shields.io/badge/04-INNOVATE-16A085?style=for-the-badge](https://img.shields.io/badge/04-INNOVATE-16A085?style=for-the-badge)" /> \</p>
+![Explore](https://img.shields.io/badge/01-EXPLORE-0A66C2?style=for-the-badge)
+![Learn](https://img.shields.io/badge/02-LEARN-6C5CE7?style=for-the-badge)
+![Create](https://img.shields.io/badge/03-CREATE-8E44AD?style=for-the-badge)
+![Innovate](https://img.shields.io/badge/04-INNOVATE-16A085?style=for-the-badge)
 
-| 🎯 CURRENT MISSION           | ⚡ TECHNICAL FOCUS      |
-| :--------------------------- | :--------------------- |
-| Building meaningful projects | Java & Data Structures |
-| Improving problem-solving    | React & JavaScript     |
-| Learning by doing            | MERN Stack & MySQL     |
+### 🎯 CURRENT MISSION
 
-### 🧠 MY DEVELOPER PHILOSOPHY
+| Focus | My Journey |
+|:--|:--|
+| 📚 Learning | Strengthening programming fundamentals |
+| 💻 Practicing | Java, DSA & problem-solving |
+| 🛠️ Building | React and MERN stack projects |
+| 🚀 Exploring | New tools and technologies |
 
-> Don't just write code. Understand it, improve it, and build something meaningful.
+### 🧠 DEVELOPER PHILOSOPHY
+
+> "Don't just write code. Understand it, improve it, and build something meaningful."
+
+![Mindset](https://img.shields.io/badge/MINDSET-Problem_Solver-blueviolet?style=flat-square)
+![Approach](https://img.shields.io/badge/APPROACH-Learn_By_Building-0A66C2?style=flat-square)
+![Goal](https://img.shields.io/badge/GOAL-Continuous_Growth-16A085?style=flat-square)
 
 <p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/MINDSET-Problem%20Solver-blueviolet?style=flat-square](https://img.shields.io/badge/MINDSET-Problem%20Solver-blueviolet?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/APPROACH-Learn%20By%20Building-0A66C2?style=flat-square](https://img.shields.io/badge/APPROACH-Learn%20By%20Building-0A66C2?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/GOAL-Continuous%20Growth-16A085?style=flat-square](https://img.shields.io/badge/GOAL-Continuous%20Growth-16A085?style=flat-square)" />
+  <b>✨ THINK. CODE. CREATE. REPEAT.</b>
 </p>
-
-<p align="center">
-&#x20; \<b>✨ THINK. CODE. CREATE. REPEAT.\</b>
-</p>
-
 
 ---
 
