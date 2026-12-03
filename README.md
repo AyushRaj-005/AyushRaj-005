@@ -151,32 +151,15 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 # 📊 GitHub Statistics
 
-
-
-<p align="center">
-  <img src="./metrics.svg" alt="Ayush Raj GitHub Metrics" width="100%" />
-</p>
-
+\<p align="center">   \<img src="./metrics.svg" alt="Ayush Raj GitHub Metrics and Contribution Calendar" width="100%" /> \</p>
 
 ---
 
 # 🔥 Contribution Streak
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=AyushRaj-005&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushRaj-005&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
+\<div align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=AyushRaj-005&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=AyushRaj-005\&theme=tokyonight\&hide_border=true)" />
+\</div>
 
 ---
 
