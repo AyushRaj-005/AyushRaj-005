@@ -165,13 +165,23 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 ---
 
-# 🐍 Contribution Snake
+## 🚀 Developer Journey
 
-<div align="center">
+\<p align="center">   \<i>Keep Learning • Keep Building • Keep Growing\</i> \</p>
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+\<div align="center">
 
-</div>
+|         🌱 Learning        |       💻 Coding       |         🛠️ Building         |         🚀 Growing         |
+| :------------------------: | :-------------------: | :--------------------------: | :------------------------: |
+| Strengthening fundamentals | Practicing Java & DSA | Creating real-world projects | Exploring new technologies |
+|          **Learn**         |      **Practice**     |           **Build**          |         **Improve**        |
+
+\</div>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Currently_Building-Projects-blueviolet?style=for-the-badge](https://img.shields.io/badge/Currently_Building-Projects-blueviolet?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Mindset-Always_Learning-0A66C2?style=for-the-badge](https://img.shields.io/badge/Mindset-Always_Learning-0A66C2?style=for-the-badge)" /> \</p>
+
+\<p align="center">   \<b>✨ Dream Big. Code Better. Achieve More.\</b> \</p>
+
 
 ---
 
