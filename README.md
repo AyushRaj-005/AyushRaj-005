@@ -151,13 +151,21 @@ My personal portfolio website showcasing my developer profile, technical skills 
 
 # 📊 GitHub Statistics
 
-<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AyushRaj-005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=AyushRaj-005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="Ayush Raj GitHub Stats"
+  />
+</p>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushRaj-005&layout=compact&theme=tokyonight&hide_border=true"/>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushRaj-005&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
 
-</div>
 
 ---
 
